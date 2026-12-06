@@ -1,0 +1,51 @@
+name: Build plugin
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:        # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write           # needed so tagged builds can publish a release
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v4
+
+      - name: Set up Java 25
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 25
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: current
+
+      # Finds build.gradle.kts even if the code sits inside a GodPlugin/ folder
+      - name: Build jar
+        run: |
+          DIR=$(dirname "$(find . -name build.gradle.kts -not -path './.git/*' | head -n 1)")
+          echo "Building in $DIR"
+          cd "$DIR"
+          gradle build --no-daemon
+          mkdir -p "$GITHUB_WORKSPACE/dist"
+          cp build/libs/*.jar "$GITHUB_WORKSPACE/dist/"
+
+      - name: Upload jar
+        uses: actions/upload-artifact@v4
+        with:
+          name: GodPlugin
+          path: dist/*.jar
+
+      # Pushing a tag like v1.4.0 also attaches the jar to a GitHub Release
+      - name: Publish release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*.jar
