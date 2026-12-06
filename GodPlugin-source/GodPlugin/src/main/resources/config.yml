@@ -1,0 +1,96 @@
+# (Used by the plugin to upgrade older configs. Leave it.)
+config-version: 4
+
+# How the gods look:
+#   layered  - real 3D models of each god, made of separate moving parts (needs the resource pack)
+#   textures - one flat picture that always faces you (needs the resource pack)
+#   blocks   - built from vanilla blocks, no pack needed
+# A god keeps the look it was summoned with; kill and summon it again after changing this.
+appearance: layered
+
+
+# Default width in blocks of a god. Change one god live with:  /god size <god> <blocks>   (or x2 / x0.5)
+# or pick the size when summoning:  /god spawn <god> <blocks>
+texture-scale: 11.0
+
+# Optional: how high (blocks) each god's center floats. Defaults: 5.2 (textures), 3.2 (blocks).
+# heights:
+#   envy: 5.2
+
+# How far in front of the player (horizontally) a god appears.
+spawn-distance: 8.0
+
+# A god only hears and answers a player who is within this many blocks of it.
+# Voice is only processed for players inside this range.
+listen-radius: 48.0
+
+# Texture pack. Upload GodPack.zip somewhere with a direct download link (for example the
+# "raw" link of the file in your GitHub repo) and paste the link here. Players are offered
+# the pack when they join, or with /god pack.
+resource-pack:
+  url: ""
+  sha1: "612eec30e4658dd0aa41b16aac3f8301404a13dd"        # sha1 of the GodPack.zip that came with the plugin
+  required: false
+  prompt: "Divine Realm: the gods need this pack to be seen."
+
+animation:
+  # Turn all movement on/off.
+  enabled: true
+  # How often the pose is refreshed (20 ticks = 1 second). The client smooths between
+  # updates, so higher = less network traffic but slightly less fluid. 4-10 is sensible.
+  update-ticks: 6
+  # How fast a god turns to face the nearest player, degrees per second (layered mode).
+  turn-speed: 70
+
+# Who sees "/god <name> say <text>" on their hotbar:
+#   sender  - the person who typed the command (default)
+#   nearby  - everyone within say-nearby-radius blocks of the god (falls back to sender)
+#   all     - every player online
+say-audience: sender
+say-nearby-radius: 32
+
+# Gods are talked to through voice chat. Set enabled: true to let them also hear typed chat.
+chat:
+  enabled: false
+
+voice:
+  # Needs the Simple Voice Chat plugin. Run /god voice download once to fetch the speech model.
+  enabled: true
+  model-folder: "vosk-model"
+  model-url: "https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip"
+  # How long a player must be quiet before their sentence counts as finished.
+  silence-ms: 900
+  # Print what gods hear to the console.
+  log-heard: true
+
+# Glowing motes in the god's colors drift around it (and surge when it hears you).
+aura:
+  enabled: true
+
+# The summoning ritual of /god spawn.
+summon:
+  ritual: true
+  duration-ticks: 200      # 10 seconds of spinning particles, then the explosion
+  radius: 5.0              # size of the particle rings
+  pop-in-seconds: 1.6      # the god grows out of the explosion
+
+# /morph: the costume a player wears.
+morph:
+  scale: 4.5               # default width in blocks. Per player: /morph <player> <god> <blocks>
+  height: 2.4              # how high the god's center floats above the player's feet
+  remove-on-death: true
+
+# Particle colors (hex). Defaults match each god's artwork.
+# colors:
+#   envy: { primary: "#2EE65A", secondary: "#C2FFD0" }
+
+speech:
+  # Hotbar text is split into pages of about this many characters (name included).
+  max-line-length: 56
+  # Typing speed: ticks per letter (1 = 20 letters a second).
+  type-ticks-per-char: 1
+  # How long a page stays up once typed: base + (letters * per-char), in ticks.
+  hold-base-ticks: 30
+  hold-ticks-per-char: 1.0
+  # Pause before the god answers something you said, in ticks (20 = 1 second).
+  reply-delay-ticks: 20

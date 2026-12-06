@@ -1,0 +1,238 @@
+god: sloth
+size: 1024
+seam_left: 260
+seam_right: 764
+pieces:
+  - id: wing_l
+    kind: WING_L
+    x: 0
+    y: 264
+    w: 304
+    h: 596
+    z: -0.0785
+    depth: 0.035
+  - id: wing_r
+    kind: WING_R
+    x: 720
+    y: 185
+    w: 304
+    h: 702
+    z: -0.0785
+    depth: 0.035
+  - id: body
+    kind: BODY
+    x: 260
+    y: 137
+    w: 504
+    h: 750
+    z: 0.0
+    depth: 0.11
+  - id: timer_big
+    kind: SPIN
+    x: 496
+    y: 700
+    w: 49
+    h: 92
+    z: 0.0662
+    depth: 0.0144
+    phase: 1.67
+    speed: 1.168
+    bob: 0.0056
+  - id: timer_a
+    kind: SPIN
+    x: 641
+    y: 416
+    w: 66
+    h: 98
+    z: 0.0687
+    depth: 0.0193
+    phase: 2.913
+    speed: -1.148
+    bob: 0.0118
+  - id: timer_b
+    kind: SPIN
+    x: 653
+    y: 576
+    w: 49
+    h: 74
+    z: 0.0662
+    depth: 0.0144
+    phase: 3.242
+    speed: -0.988
+    bob: 0.0069
+  - id: timer_c
+    kind: SPIN
+    x: 667
+    y: 191
+    w: 57
+    h: 92
+    z: 0.0673
+    depth: 0.0167
+    phase: 5.396
+    speed: -1.533
+    bob: 0.0081
+  - id: timer_d
+    kind: SPIN
+    x: 35
+    y: 449
+    w: 55
+    h: 53
+    z: 0.0668
+    depth: 0.0155
+    phase: 3.783
+    speed: 1.715
+    bob: 0.009
+  - id: card_right
+    kind: SWAY
+    x: 874
+    y: 361
+    w: 85
+    h: 149
+    z: 0.0715
+    depth: 0.0249
+    phase: 2.879
+    speed: 1.469
+    bob: 0.0109
+  - id: card_left
+    kind: SWAY
+    x: 211
+    y: 268
+    w: 63
+    h: 119
+    z: 0.0682
+    depth: 0.0185
+    phase: 2.598
+    speed: -1.686
+    bob: 0.009
+  - id: obj0
+    kind: SPIN
+    x: 292
+    y: 160
+    w: 42
+    h: 74
+    z: 0.0495
+    depth: 0.0123
+    phase: 5.078
+    speed: 1.335
+    bob: 0.0056
+  - id: obj1
+    kind: SPIN
+    x: 143
+    y: 235
+    w: 69
+    h: 62
+    z: 0.0484
+    depth: 0.0182
+    phase: 2.459
+    speed: -1.732
+    bob: 0.0047
+  - id: obj2
+    kind: SPIN
+    x: 957
+    y: 414
+    w: 44
+    h: 48
+    z: 0.0599
+    depth: 0.0129
+    phase: 3.089
+    speed: -1.096
+    bob: 0.0081
+  - id: obj3
+    kind: SPIN
+    x: 494
+    y: 792
+    w: 53
+    h: 63
+    z: -0.0664
+    depth: 0.0155
+    phase: 2.16
+    speed: -1.409
+    bob: 0.0061
+  - id: obj4
+    kind: SPIN
+    x: 166
+    y: 506
+    w: 48
+    h: 38
+    z: 0.0649
+    depth: 0.0117
+    phase: 5.437
+    speed: -1.254
+    bob: 0.0092
+  - id: obj5
+    kind: SPIN
+    x: 679
+    y: 295
+    w: 34
+    h: 42
+    z: -0.0626
+    depth: 0.0117
+    phase: 5.874
+    speed: 0.937
+    bob: 0.0071
+  - id: obj6
+    kind: SPIN
+    x: 876
+    y: 669
+    w: 36
+    h: 38
+    z: 0.0649
+    depth: 0.0117
+    phase: 3.064
+    speed: -1.165
+    bob: 0.0097
+  - id: obj7
+    kind: SPIN
+    x: 809
+    y: 513
+    w: 32
+    h: 38
+    z: 0.0649
+    depth: 0.0117
+    phase: 0.273
+    speed: -1.022
+    bob: 0.0072
+  - id: obj8
+    kind: SPIN
+    x: 893
+    y: 529
+    w: 30
+    h: 57
+    z: -0.0675
+    depth: 0.0117
+    phase: 5.211
+    speed: 1.729
+    bob: 0.0085
+  - id: obj9
+    kind: SPIN
+    x: 919
+    y: 265
+    w: 24
+    h: 31
+    z: 0.052
+    depth: 0.0117
+    phase: 4.398
+    speed: -1.321
+    bob: 0.0075
+  - id: obj10
+    kind: SPIN
+    x: 66
+    y: 253
+    w: 25
+    h: 35
+    z: 0.0254
+    depth: 0.0117
+    phase: 5.79
+    speed: 1.491
+    bob: 0.0047
+  - id: obj11
+    kind: SPIN
+    x: 685
+    y: 166
+    w: 17
+    h: 23
+    z: -0.0031
+    depth: 0.0117
+    phase: 0.702
+    speed: -1.589
+    bob: 0.0062

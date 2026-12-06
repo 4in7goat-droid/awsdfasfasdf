@@ -1,0 +1,172 @@
+god: gluttony
+size: 1024
+seam_left: 280
+seam_right: 744
+pieces:
+  - id: wing_l
+    kind: WING_L
+    x: 2
+    y: 125
+    w: 322
+    h: 730
+    z: -0.0785
+    depth: 0.035
+  - id: wing_r
+    kind: WING_R
+    x: 700
+    y: 143
+    w: 324
+    h: 690
+    z: -0.0785
+    depth: 0.035
+  - id: body
+    kind: BODY
+    x: 280
+    y: 106
+    w: 464
+    h: 812
+    z: 0.0
+    depth: 0.11
+  - id: obj0
+    kind: SPIN
+    x: 1
+    y: 391
+    w: 91
+    h: 147
+    z: 0.0723
+    depth: 0.0267
+    phase: 3.456
+    speed: -1.19
+    bob: 0.0075
+  - id: obj1
+    kind: SPIN
+    x: 725
+    y: 680
+    w: 97
+    h: 129
+    z: 0.0732
+    depth: 0.0284
+    phase: 6.143
+    speed: -1.573
+    bob: 0.0056
+  - id: obj2
+    kind: SPIN
+    x: 907
+    y: 276
+    w: 94
+    h: 118
+    z: 0.0728
+    depth: 0.0275
+    phase: 1.707
+    speed: -1.41
+    bob: 0.0076
+  - id: obj3
+    kind: SPIN
+    x: 38
+    y: 587
+    w: 76
+    h: 63
+    z: 0.0731
+    depth: 0.0185
+    phase: 5.088
+    speed: 1.707
+    bob: 0.0111
+  - id: obj4
+    kind: SPIN
+    x: 83
+    y: 462
+    w: 56
+    h: 58
+    z: 0.0672
+    depth: 0.0164
+    phase: 5.624
+    speed: 1.5
+    bob: 0.0083
+  - id: obj5
+    kind: SPIN
+    x: 961
+    y: 530
+    w: 56
+    h: 49
+    z: -0.0187
+    depth: 0.0144
+    phase: 3.551
+    speed: 1.043
+    bob: 0.0049
+  - id: obj6
+    kind: SPIN
+    x: 116
+    y: 539
+    w: 55
+    h: 49
+    z: -0.0549
+    depth: 0.0144
+    phase: 0.335
+    speed: 1.425
+    bob: 0.0103
+  - id: obj7
+    kind: SPIN
+    x: 0
+    y: 310
+    w: 44
+    h: 45
+    z: -0.0029
+    depth: 0.0129
+    phase: 4.6
+    speed: -1.545
+    bob: 0.012
+  - id: obj8
+    kind: SPIN
+    x: 936
+    y: 233
+    w: 36
+    h: 65
+    z: 0.0649
+    depth: 0.0117
+    phase: 2.99
+    speed: -1.325
+    bob: 0.0043
+  - id: obj9
+    kind: SPIN
+    x: 918
+    y: 198
+    w: 36
+    h: 59
+    z: 0.0649
+    depth: 0.0117
+    phase: 4.237
+    speed: 1.798
+    bob: 0.0044
+  - id: obj10
+    kind: SPIN
+    x: 72
+    y: 372
+    w: 42
+    h: 41
+    z: 0.065
+    depth: 0.012
+    phase: 4.253
+    speed: -1.099
+    bob: 0.0092
+  - id: obj11
+    kind: SPIN
+    x: 761
+    y: 390
+    w: 49
+    h: 42
+    z: 0.0652
+    depth: 0.0123
+    phase: 5.845
+    speed: 1.393
+    bob: 0.0114
+  - id: obj12
+    kind: SPIN
+    x: 250
+    y: 149
+    w: 25
+    h: 27
+    z: 0.0297
+    depth: 0.0117
+    phase: 2.254
+    speed: -1.644
+    bob: 0.0066

@@ -1,0 +1,26 @@
+name: GodPlugin
+version: 1.1.0
+main: dev.divinerealm.god.GodPlugin
+api-version: '26.2'
+description: The seven gods as animated 3D display entities that you summon, morph into, and talk to through voice chat.
+softdepend: [voicechat]
+libraries:
+  - com.alphacephei:vosk:0.3.45
+  - net.java.dev.jna:jna:5.13.0
+commands:
+  god:
+    description: Summon, remove or speak for a god.
+    usage: /god <spawn|kill|say|voice|pack|reload> ...
+    permission: god.admin
+  morph:
+    description: Turn a player into a god.
+    usage: /morph <player> <god>
+    permission: god.admin
+  unmorph:
+    description: Turn a morphed player back.
+    usage: /unmorph <player>
+    permission: god.admin
+permissions:
+  god.admin:
+    description: Allows summoning, killing and morphing.
+    default: op
